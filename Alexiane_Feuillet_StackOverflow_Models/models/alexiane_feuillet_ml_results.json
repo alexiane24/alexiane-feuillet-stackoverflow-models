@@ -1,0 +1,24 @@
+{
+  "best": "linear_svc",
+  "n_train": 2772,
+  "n_test": 693,
+  "n_classes": 25,
+  "results": {
+    "logreg": {
+      "accuracy": 0.5613275613275613,
+      "macro_f1": 0.560357334527729,
+      "weighted_f1": 0.5621051846466536,
+      "top3_accuracy": 0.7604617604617605,
+      "any_tag_accuracy": 0.6277056277056277,
+      "train_seconds": 7.2
+    },
+    "linear_svc": {
+      "accuracy": 0.5728715728715729,
+      "macro_f1": 0.5647778535399492,
+      "weighted_f1": 0.568775901369121,
+      "top3_accuracy": 0.7575757575757576,
+      "any_tag_accuracy": 0.6334776334776335,
+      "train_seconds": 1.1
+    }
+  }
+}

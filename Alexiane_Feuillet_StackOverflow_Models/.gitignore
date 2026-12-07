@@ -1,0 +1,4 @@
+__pycache__/
+.pytest_cache/
+# bert weights are to big for github (>100MB), see README
+models/alexiane_feuillet_dl_distilbert/model.safetensors

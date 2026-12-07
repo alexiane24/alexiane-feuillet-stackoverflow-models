@@ -1,0 +1,26 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 6321.96it/s]
+[transformers] [1mDistilBertForSequenceClassification LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_layer_norm.weight | UNEXPECTED | 
+vocab_transform.bias    | UNEXPECTED | 
+vocab_layer_norm.bias   | UNEXPECTED | 
+vocab_transform.weight  | UNEXPECTED | 
+vocab_projector.bias    | UNEXPECTED | 
+classifier.bias         | MISSING    | 
+pre_classifier.bias     | MISSING    | 
+classifier.weight       | MISSING    | 
+pre_classifier.weight   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+{'epoch': 1, 'train_loss': 2.8867297814442563, 'val_macro_f1': 0.1419084325141149, 'val_acc': 0.37050359712230213} 174s
+{'epoch': 2, 'train_loss': 2.009237518677345, 'val_macro_f1': 0.39584454315805195, 'val_acc': 0.5503597122302158} 365s
+{'epoch': 3, 'train_loss': 1.462851072733219, 'val_macro_f1': 0.4595666850318314, 'val_acc': 0.5611510791366906} 543s
+{'epoch': 4, 'train_loss': 1.1291892115886395, 'val_macro_f1': 0.45413100507046894, 'val_acc': 0.5467625899280576} 717s
+{'epoch': 5, 'train_loss': 0.9045567925159748, 'val_macro_f1': 0.4803851056979543, 'val_acc': 0.564748201438849} 891s
+{'epoch': 6, 'train_loss': 0.7802719913232021, 'val_macro_f1': 0.4763919196611117, 'val_acc': 0.5611510791366906} 1056s
+test {'accuracy': 0.5411255411255411, 'macro_f1': 0.4709931228891883, 'weighted_f1': 0.5233534952245859, 'top3_accuracy': 0.7676767676767676, 'any_tag_accuracy': 0.5988455988455988, 'train_seconds': 1067.8}
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 16.49it/s]
