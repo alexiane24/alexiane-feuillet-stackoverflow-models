@@ -19,7 +19,7 @@ Both are trained and tested on the same split so the comparaison is fair.
 - `distilbert-base-uncased` with a classification layer, all the model is fine tuned.
 - 6 epochs, lr 5e-5, batch 32, max 40 tokens. I used 10% of the train as validation to keep the best epoch (it was the epoch 5).
 - Saved in fp16 because the model is heavy : `models/alexiane_feuillet_dl_distilbert/`.
-- The weights (`model.safetensors`, 128MB) are to big for github, you can download them here : [Google Drive](https://drive.google.com/file/d/1aSn_RD_tLC0WJsrMVFD-P-mwQ4ejmm5_/view?usp=sharing) (or retrain with `train_dl.py`).
+- The weights (`alexiane_feuillet_model.safetensors`, 128MB) are to big for github, you can download them here : [Google Drive](https://drive.google.com/file/d/1aSn_RD_tLC0WJsrMVFD-P-mwQ4ejmm5_/view?usp=sharing). Rename it to `model.safetensors` and put it in `models/alexiane_feuillet_dl_distilbert/` before loading (or retrain with `train_dl.py`).
 
 ## Results (on the test)
 | model | accuracy | macro F1 | weighted F1 | top 3 acc | any tag acc | train time |
